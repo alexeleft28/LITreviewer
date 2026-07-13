@@ -1,0 +1,41 @@
+- SCOPUS
+https://dev.elsevier.com/search.html#!/Scopus_Search/ScopusSearch
+https://dev.elsevier.com/
+
+- SCIENCE DIRECT
+https://dev.elsevier.com/documentation/ScienceDirectSearchAPI.wadl
+
+- SPRINGER LINK
+https://dev.springernature.com/docs/supported-query-params/
+https://dev.springernature.com/docs/rate-limit-details/rate-limits/?source=data-solutions
+https://dev.springernature.com/docs/api-endpoints/metadata-api/
+https://dev.springernature.com/docs/quick-start/api-access/
+https://dev.springernature.com/
+
+- SEMANTIC SCHOLAR
+https://api.semanticscholar.org/api-docs/
+https://www.semanticscholar.org/product/api/tutorial#base-urls
+https://api.semanticscholar.org/api-docs/#tag/Paper-Data/operation/get_graph_paper_bulk_search
+https://dev.elsevier.com/
+
+- CLARIVATE WEB OF SCIENCE
+https://webofscience.zendesk.com/hc/en-us
+https://api.clarivate.com/swagger-ui/?apikey=6a4649127a40b201652c4fbdb1a6029fcf750b2f&url=https%3A%2F%2Fdeveloper.clarivate.com%2Fapis%2Fwos-starter%2Fswagger%3FforUser%3Dab5845b7acb5faeeecb978c508072126042db03f
+https://webofscience.zendesk.com/hc/en-us/articles/20130361503249-Advanced-Search-Query-Builder#h_01HF6MRQ5SQS874SZ27Q07DXPM
+
+- BIORXIV/MEDRXIV
+https://api.biorxiv.org/
+https://api.medrxiv.org/
+
+- ARXIV
+https://info.arxiv.org/help/api/user-manual.html
+https://info.arxiv.org/help/api/basics.html
+https://info.arxiv.org/help/api/index.html
+
+- PUBMED CENTRAL
+https://pmc.ncbi.nlm.nih.gov/tools/developers/
+https://www.ncbi.nlm.nih.gov/home/develop/api/
+
+- GOOGLE SCHOLAR
+https://serpapi.com/scholarly-articles
+https://serpapi.com/google-scholar-api
